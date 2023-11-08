@@ -8,9 +8,12 @@ Welcome to the Videojoc wiki!
 - [Estado del Arte](EstadoDelArte)
 - [Herramientas Colaborativas](HerramientasColaborativas)
 
+---
 
 ### Índice de figuras
 
-
+---
 
 ### Índice de tablas
+
+---
