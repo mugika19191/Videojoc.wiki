@@ -6,8 +6,16 @@ Welcome to the Videojoc wiki!
 - [Índices](Indices)
 - [Introducción](Introduccion)
 - [Estado del Arte](EstadoDelArte)
-- [Herramientas Colaborativas](HerramientasColaborativas)
-
+- [Herramientas colaborativas](HerramientasColaborativas)
+- [Implicaciones legales](ImplicacionesLegales)
+- [Planificación temporal](Planificación temporal)
+- [Plan de riesgos](PlanDeRiesgos)
+- [Diseño, implementación, pruebas...](DiseñoImplementaciónPruebas...)
+- [Conclusiones](Conclusiones)
+- [Bibliografía](Bibliografía)
+- [Glosario](Glosario)
+- [Anexos](Anexos)
+- [FAQ](FAQ)
 ---
 
 ### Índice de figuras
