@@ -1,1 +1,1 @@
-Escribi el glosario usado
+Escribir el glosario usado
