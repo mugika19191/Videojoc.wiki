@@ -1,0 +1,1 @@
+Escribi el glosario usado
