@@ -3,7 +3,7 @@ Welcome to the Videojoc wiki!
 ### Índice de contenido
 - [Agradecimientos](Agradecimientos)
 - [Abstract](Abstract)
-- [Índices](Indices)
+- [Índices](Home)
 - [Introducción](Introduccion)
 - [Estado del Arte](EstadoDelArte)
 - [Herramientas colaborativas](HerramientasColaborativas)
