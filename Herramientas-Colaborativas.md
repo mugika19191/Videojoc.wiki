@@ -25,6 +25,10 @@ En el proceso de selección del gestor de documentación para nuestro proyecto c
 * Evaluación: La Wiki de GitHub cumple con este criterio al permitir la colaboración en tiempo real. Esta funcionalidad facilita la sincronización entre los miembros del equipo, asegurando que todos estén al tanto de los cambios y puedan contribuir de manera efectiva.
 <br/><br/>
 
+#### Alternativas consideradas
+Como se ha mencionado con anterioridad, durante el proceso de evaluación de herramientas colaborativas para nuestro proyecto, consideramos alternativas como Overleaf, Google Drive y Wikidot. Aunque cada una de estas opciones tenga sus propias fortalezas, optamos por no seleccionarlas debido a distintas razones. Overleaf, a pesar de ofrecer un entorno colaborativo robusto para la creación de documentos, implicaba costos adicionales para acceder al historial de versiones, lo cual no se alineaba con nuestro objetivo de mantener el proyecto dentro de un presupuesto limitado. Google Drive, aunque es una plataforma versátil para el almacenamiento y colaboración de documentos, carecía de una integración directa con el repositorio de código, lo que podría haber dificultado la gestión centralizada de la documentación. Wikidot, si bien es una plataforma de wikis, no proporcionaba la integración y rastreo de versiones tan directos como lo hace la Wiki de GitHub. La elección final se basó en la capacidad de la Wiki de GitHub para integrarse perfectamente con nuestro repositorio, ofrecer un historial claro de versiones y facilitar la colaboración en tiempo real, aspectos cruciales para el éxito de nuestro proyecto colaborativo de desarrollo de software.
+<br/><br/>
+
 
 #### Evaluación final
 La implementación de la Wiki de GitHub ha demostrado ser altamente beneficiosa para el desarrollo integral de nuestro proyecto colaborativo.   Entre las ventajas más destacadas se encuentran:
