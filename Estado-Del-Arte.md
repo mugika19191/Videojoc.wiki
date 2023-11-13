@@ -5,8 +5,14 @@ Godot Engine es un motor gráfico de código libre bajo licencia MIT publicado p
 Con el fin de realizar el proyecto mencionado anteriormente, se revisarán las últimas noticias relacionadas con Godot para conocer su estado actual.
 <br/>
 Para finalizar, se hablará del estado actual del motor Godot y su posible influencia en el sector del videojuego.
-
+<br/>
 # Investigaciones
 Vamos a dividir el estado del arte en dos partes:
-### Estado actual de Godot
-Segun la encuesta realizada por la propia Godot en 2023, se ha podido saber que el uso de esta tecnología ha subido un 87% entre los desarrolladores independientes, sobre todo por la polémica generada por su mayor competidor: Unity
+## Uso actual de Godot
+Segun la encuesta realizada por la propia Godot en 2023, se ha podido saber que el uso de esta tecnología ha subido un 87% entre los desarrolladores independientes, sobre todo por la polémica generada por su mayor competidor relacionado con la monetización: Unity
+<br/>
+## Métodos de diseño en Godot Engine
+Godot engine tiene varios elementos relacionados con el diseño que pueden facilitar mucho la experiencia con el usuario que los use. Un pequeño resumen para mencionar varias curiosidades:
+<br/>
+###  Alternar entre 2D y 3D
+Godot ofrece la facilidad para alternar 
