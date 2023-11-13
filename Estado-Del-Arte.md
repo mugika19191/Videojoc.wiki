@@ -15,4 +15,13 @@ Segun la encuesta realizada por la propia Godot en 2023, se ha podido saber que 
 Godot engine tiene varios elementos relacionados con el diseño que pueden facilitar mucho la experiencia con el usuario que los use. Un pequeño resumen para mencionar varias curiosidades:
 <br/>
 ###  Alternar entre 2D y 3D
-Godot ofrece la facilidad para alternar 
+Godot ofrece la facilidad para alternar entre estos dos estilos sin ningún tipo de complicación. Es por eso que en nuestro juego, se pueden observar vario elementos de diferentes estilos visuales para crear una alternancia de estilos.
+<br/>
+### Código Libre
+Al ser una tecnología de software libre, es posible que un usuario cambie y actualize los elementos del motor, creando así una relación usuario-servicio óptima y eficiente.
+<br/>
+### Actualizaciones constantes
+Debido al número de usuarios activos en la plataforma, es más que frecuente una actualización cada poco tiempo que mejora varias cosas del motor
+<br/>
+# Conclusiones
+Después de hacer una amplia revisión del estado actual de Godot, podemos afirmar que el uso de esta tecnología esta en auge, y que debido al aumento de usuarios en los últimos meses, es más que probable que la calidad de los servicios se vea más que aumentada
