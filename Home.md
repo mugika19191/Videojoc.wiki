@@ -11,7 +11,7 @@ Welcome to the Videojoc wiki!
 - [Planificación temporal](Planificación-Temporal)
 - [Plan de riesgos](Plan-De-Riesgos)
 - [Diseño, implementación, pruebas...](Diseño-Implementación-Pruebas)
-- [Conclusiones](Conclusiones)
+- [Conclusiones del trabjo](Conclusiones-Del-Trabajo)
 - [Bibliografía](Bibliografía)
 - [Glosario](Glosario)
 - [Anexos](Anexos)
