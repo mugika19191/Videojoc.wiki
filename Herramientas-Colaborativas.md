@@ -18,10 +18,20 @@ En nuestra búsqueda de herramientas colaborativas para respaldar el desarrollo 
 3. Historial de Cambios Transparente:
 * Definición del Criterio: La claridad en el historial de cambios es fundamental para el seguimiento y la comprensión de la evolución del código.
 * Evaluación: GitHub proporciona un historial claro y accesible de todos los cambios realizados en el repositorio, permitiendo una trazabilidad efectiva y una revisión detallada.
+<br/>
+
+4. Comunidad de usuarios: 
+* Definición del Criterio: El tamaño de la comunidad de usuarios de una plataforma de control de versiones puede influir en la disponibilidad de recursos de soporte, resolución de problemas y colaboración interproyectos.
+* Evaluación: GitHub destaca por su extensa y activa comunidad de usuarios. La abundancia de recursos, como tutoriales, foros y contribuciones a proyectos de código abierto, refuerza la robustez de la plataforma y la capacidad de obtener ayuda en caso de necesidad.
+<br/>
+
+5. Familiaridad con la herramienta:
+* Definición del Criterio: La familiaridad previa del equipo con la herramienta seleccionada puede influir en la productividad y la adaptación fluida al nuevo entorno de desarrollo.
+* Evaluación: : GitHub fue la elección natural debido a la familiaridad previa del equipo con la plataforma. Esta familiaridad agilizó la transición y permitió que todos los miembros aprovecharan rápidamente las características avanzadas, optimizando así la eficiencia del flujo de trabajo colaborativo.
 <br/><br/>
 
 #### Alternativas consideradas
-Después de considerar varias alternativas para el control de versiones, como GitLab y Bitbucket, finalmente optamos por GitHub. Aunque GitLab ofrece una amplia gama de características, no encontramos una ventaja significativa en términos de integración y comunidad de usuarios en comparación con GitHub. Por otro lado, aunque Bitbucket es una opción sólida, carece del reconocimiento y el amplio ecosistema que ofrece GitHub a nivel mundial en el desarrollo de software. En este caso, todas las alternativas valoradas cumplen los criterios, sin embargo, la decisión final de utilizar Github se basó en la combinación única de funcionalidades avanzadas y una gran base de usuarios que garantizan una plataforma sólida y confiable para el control de versiones. Cabe mencionar que la familiaridad previa que todos los miembros del grupo tenían con la herramienta GitHub también fue un factor importante a la hora de tomar esta decisión.
+Después de considerar varias alternativas para el control de versiones, como GitLab y Bitbucket, finalmente optamos por GitHub. Aunque GitLab ofrece una amplia gama de características, no encontramos una ventaja significativa en términos de integración y comunidad de usuarios en comparación con GitHub. Por otro lado, aunque Bitbucket es una opción sólida, carece del reconocimiento y el amplio ecosistema que ofrece GitHub a nivel mundial en el desarrollo de software. En este caso, todas las alternativas valoradas cumplen los tres primeros criterios ( Integración con el Desarrollo del Proyecto, Gestión Efectiva de Ramas e Historial de Cambios Transparente ), sin embargo, la decisión final de utilizar Github se basó en la gran base de usuarios que garantizan que es una plataforma sólida y confiable para el control de versiones. Por otro lado, cabe mencionar que la familiaridad previa que todos los miembros del grupo tenían con la herramienta GitHub también fue un factor importante a la hora de tomar esta decisión, ya que ningún integrante había utilizado ni GitLab ni Bitbucket con anterioridad.
 <br/><br/>
 
 
