@@ -9,6 +9,6 @@ De la mano de esto vino el audio, excepto que en este apartado disponíamos de u
 Finalmente, en cuanto al código que utilizamos en los scripts, más allá del que nos ofrece la aplicación de Godot, todo fue diseñado por nuestros programadores, eliminando el riesgo de plagio casi por completo.
 
 ---
-### Datos personales!?
-
+### Datos personales
+El Reglamento General de Protección de Datos Europeo, en su artículo 4.1 indica que los datos personales son cualquier información que sea capaz de identificar a una persona física. Entre los mismos se pueden incluir datos como nombres, números de identificación, localización, id digitales o cualquier elemento distintivo que implique una identidad.
 ---
