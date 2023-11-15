@@ -1,4 +1,7 @@
 ### Resumen
+A lo largo del desarrollo de este proyecto colaborativo hemos creado un videojuego utilizando el motor Godot, que combina la estética 2D con la inmersión visual de un entorno 3D. Este trabajo nos ha permitido poner énfasis en la colaboración y la gestión eficiente de desarrollo software y documentación. Este documento cubre la selección y análisis de herramientas de colaboración, la arquitectura y el diseño de juegos, la gestión de requisitos y los aspectos legales considerados durante el proceso.
+  
+Completar este proyecto ha aumentado nuestra comprensión sobre la colaboración eficaz y la gestión de proyectos en el campo del desarrollo de software. Al integrar herramientas como GitHub para el control de versiones y su Wiki para la gestión de documentos, hemos visto beneficios tangibles en términos de transparencia, colaboración y trazabilidad. Mientras celebramos los logros obtenidos en el desarrollo del juego, reconocemos la importancia de una evaluación continua y de la flexibilidad para adaptarnos a las dinámicas del desarrollo de software. Este proyecto no sólo es un hito en nuestro recorrido académico, sino también una base sólida para futuros proyectos conjuntos y un mayor desarrollo de nuestras habilidades en el apasionante mundo del desarrollo de software.
 
 ---
 ### Conclusiones
