@@ -35,3 +35,5 @@ Los usuarios tienen derecho a solicitar a los desarrolladores la eliminación de
 Como podemos observar, los derechos giran en torno a la protección de los datos personales, por lo que no toman una relevancia especialmente alta en nuestro proyecto, ya que se trata de una aplicación local, sin identificadores personales, juego cooperativo ni transacciones de datos de ningún tipo.
 
 ---
+### PEGI y distribución digital
+Los videojuegos distribuidos en STEAM de forma digital no necesitan ninguna valoración de PEGI. No tenemos capacidad para distribuir de forma física un juego pero si lo tuviéramos probablemente sería clasificado como PEGI 7, es decir, el juego contiene escenas con suave violencia que no son detallistas.
