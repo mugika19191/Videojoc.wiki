@@ -12,4 +12,24 @@ Finalmente, en cuanto al código que utilizamos en los scripts, más allá del q
 ### Datos personales
 El Reglamento General de Protección de Datos Europeo, en su artículo 4.1 indica que los datos personales son cualquier información que sea capaz de identificar a una persona física. Entre los mismos se pueden incluir datos como nombres, números de identificación, localización, id digitales o cualquier elemento distintivo que implique una identidad.
 
+Dentro de estos derechos se pueden encontrar varios clave en el ámbito d elos videojuegos:
+
+**1. Derecho de Acceso:**
+Los usuarios deben de poder obtener la información que los juegos recopilan sobre ellos.
+
+**2. Derecho de Limitación:**
+Los usuarios pueden pedir la limitación del tratamiento de sus datos personales en casos particulares.
+
+**3. Derecho de Oposición:**
+Los usuarios pueden oponerse al tratamiento de sus datos personales en ciertas situaciones, aunque no siempre se cumple, contradiciendo la premisa del RPGD de su "oposición en todo momento"
+
+**4. Derecho de Portabilidad:**
+Similar al derecho de acceso, permite a los usuarios recibir sus datos, exigiendo también la posibilidad de transmitir estos datos a un nuevo controlador.
+
+**5. Derecho de Rectificación:**
+Los usuarios tienen derecho a corregir cualquier dato personal incorrecto o incompleto.
+
+**6. Derecho de Supresión:**
+Los usuarios tienen derecho a solicitar a los desarrolladores la eliminación de todos sus datos personales recopilados hasta el momento.
+
 ---
