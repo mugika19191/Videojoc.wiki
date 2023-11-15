@@ -43,24 +43,6 @@ La elección de GitHub como nuestro sistema de control de versiones ha demostrad
 * Gestión Eficiente de Ramas: La capacidad de trabajar con ramas de manera efectiva ha facilitado el desarrollo simultáneo de funciones y la implementación ordenada de cambios.
 
 * Transparencia en el Historial de Cambios: El historial de cambios en GitHub es claro y accesible, lo que facilita la revisión y la comprensión de la evolución del código a lo largo del tiempo, e incluso la posibilidad de volver a versiones antiguas del código desarrollado.
-<br/><br/>
-
-
-#### Puntos de mejora futura
-Aunque GitHub ha demostrado ser una elección sólida, reconocemos la importancia de seguir explorando características avanzadas y adaptaciones específicas a medida que nuestros proyectos evolucionan.
-<br/><br/>
-
-
-#### Conclusión
-La elección de GitHub como nuestra herramienta de control de versiones ha sido fundamental para el éxito de nuestro proyecto colaborativo. Algunas lecciones clave y consideraciones para proyectos futuros incluyen:
-* Formación Continua: Reconocemos la importancia de una formación continua para garantizar que todos los miembros del equipo estén familiarizados con las características avanzadas de GitHub y maximicen su uso.
-
-* Flexibilidad en la Evaluación de Herramientas: Aunque hemos encontrado en GitHub una buena opción, somos conscientes de la importancia de mantener la flexibilidad y evaluar constantemente las herramientas disponibles para asegurarnos de que sigan siendo las más adecuadas para nuestras necesidades en constante cambio.
-
-* Enfoque en la Comunidad: La decisión de elegir GitHub no solo se fundamentó en sus características técnicas, sino también en la sólida comunidad de desarrolladores que proporciona. Esta mentalidad comunitaria ha demostrado ser un recurso valioso y será un factor crítico en nuestras futuras decisiones acerca de herramientas para el desarrollo colaborativo.
-<br/>
-
-En conclusión,la implementación de GitHub como nuestro sistema de control de versiones ha demostrado ser una elección sólida y fundamentada. Su integración sin problemas, la gestión eficiente de ramas y la transparencia en el historial de cambios han sido factores clave en el éxito de nuestro proyecto colaborativo. Esta experiencia refuerza la importancia de seleccionar herramientas que no solo satisfagan los requisitos técnicos, sino que también se integren de manera coherente en el flujo de trabajo general del equipo, sentando así una base sólida para proyectos futuros y el crecimiento continuo de nuestra comunidad de desarrollo.
 
 ---
 <br/><br/>
@@ -112,25 +94,5 @@ Por otro lado, además de las ventajas de esta herramienta, también hemos encon
 * Curva de Aprendizaje: Al principio, algunos miembros del equipo pudieron experimentar dificultades a la hora de familiarizarse con la herramienta de gestión de documentación que ha sido seleccionada.
 
 * Posibles Conflictos en la Colaboración Simultánea: La colaboración simultánea en documentos puede dar lugar a conflictos. Sin una comunicación clara sobre quién está trabajando en qué parte, podrían surgir situaciones donde se sobrescriban cambios inadvertidamente.
-<br/><br/>
-
-
-#### Puntos de mejora futura
-Aunque la Wiki de GitHub ha cumplido con nuestros requisitos de manera sobresaliente, reconocemos que cada herramienta tiene sus limitaciones. Para proyectos futuros, consideraríamos explorar soluciones específicas para documentación técnica que ofrezcan funciones más avanzadas de colaboración y seguimiento de cambios.
-<br/><br/>
-
-
-#### Conclusión
-Las lecciones aprendidas de este proyecto nos han llevado a algunas deducciones importantes:
-* Formación Inicial: Es crucial proporcionar una formación inicial sólida en el uso de las herramientas colaborativas para todo el equipo. Esto ayuda a minimizar la curva de aprendizaje y a garantizar una connaturalización más suave.
-
-* Comunicación Clara: La comunicación clara sobre quién está trabajando en qué parte del proyecto es esencial para evitar conflictos y garantizar una colaboración efectiva.
-
-* Evaluación Continua: La evaluación continua de las herramientas utilizadas es necesaria. Si bien las herramientas colaborativas actuales han sido beneficiosas, siempre estamos abiertos a explorar nuevas soluciones que puedan ofrecer funciones avanzadas y mejorar la eficiencia del equipo.
-
-* Flexibilidad en las Herramientas: Es importante mantener cierta flexibilidad en la elección de herramientas colaborativas para adaptarse a las necesidades específicas de cada proyecto. Cada proyecto puede tener requisitos únicos, y la elección de herramientas debe alinearse con esos requisitos para optimizar la colaboración y el desarrollo.
-<br/>
-
-En conclusión, la elección fundamentada de la Wiki de GitHub como gestor de documentación ha sido crucial para el éxito de nuestro proyecto colaborativo. La integración perfecta con el repositorio, el historial de versiones transparente y la colaboración eficiente en tiempo real han contribuido significativamente a la calidad y coherencia de nuestra documentación. Esta experiencia refuerza la importancia de seleccionar herramientas que se alineen estrechamente con los objetivos y requisitos específicos de un proyecto colaborativo, sentando así una base sólida para futuros desarrollos.
 
 ---
