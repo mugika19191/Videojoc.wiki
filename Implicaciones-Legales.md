@@ -11,4 +11,5 @@ Finalmente, en cuanto al código que utilizamos en los scripts, más allá del q
 ---
 ### Datos personales
 El Reglamento General de Protección de Datos Europeo, en su artículo 4.1 indica que los datos personales son cualquier información que sea capaz de identificar a una persona física. Entre los mismos se pueden incluir datos como nombres, números de identificación, localización, id digitales o cualquier elemento distintivo que implique una identidad.
+
 ---
