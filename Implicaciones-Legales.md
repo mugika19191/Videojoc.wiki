@@ -32,4 +32,6 @@ Los usuarios tienen derecho a corregir cualquier dato personal incorrecto o inco
 **6. Derecho de Supresión:**
 Los usuarios tienen derecho a solicitar a los desarrolladores la eliminación de todos sus datos personales recopilados hasta el momento.
 
+Como podemos observar, los derechos giran en torno a la protección de los datos personales, por lo que no toman una relevancia especialmente alta en nuestro proyecto, ya que se trata de una aplicación local, sin identificadores personales, juego cooperativo ni transacciones de datos de ningún tipo.
+
 ---
