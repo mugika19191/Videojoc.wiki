@@ -1,8 +1,11 @@
 ### Recursos Digitales
 En cuanto a la obtención de assets, hay que tener muy presente los derechos de autor a los que pueden estar sujetas las imágenes, el audio, las texturas, los modelos e incluso ciertas piezas de código predefinido, por lo que en lugar de conseguir estos recursos desde el principio, comenzamos utilizando versiones temporales o "place holder".
+
 Tras la fase inicial del desarrollo, a la hora de implementar el combate y la pantalla pertinente, utilizamos imágenes para representar a los enemigos y un fondo genérico en el que transcurrían los eventos. Por parte de los enemigos tomamos imágenes de artistas sobre las que no teníamos jurisdicción de uso, que posteriormente tuvimos que cambiar por artículos gratuitos; y en cuanto al fondo, decidimos tomar otra ruta y utilizar una Inteligencia Artificial, que a su vez nos presentó con un problema diferente, la moralidad que conlleva el uso de estas herramientas como sustituto artístico.
 Desde el comienzo habíamos barajado el uso de los recursos gratuitos que ofrecen páginas como [itch.io](https://itch.io/game-assets/tag-8-direction), y dado que en este caso no disponemos de la financiación necesaria como para tramitar la propiedad intelectual que utilizaríamos en el proyecto, procedimos con estas muestras gratuitas.
+
 De la mano de esto vino el audio, excepto que en este apartado disponíamos de un encargado de sonido con el suficiente conocimiento como para crear pistas musicales desde cero, quitándonos así esta preocupación. Al final del proyecto se concretaron un total de cuatro canciones que se utilizarían en el juego, tres de ellas compuestas por nuestro especialista y un cuarta que, a falta de tiempo, fue tomada de un canal de YouTube que ofrece música gratuita sin derechos intelectuales.
+
 Finalmente, en cuanto al código que utilizamos en los scripts, más allá del que nos ofrece la aplicación de Godot, todo fue diseñado por nuestros programadores, eliminando el riesgo de plagio casi por completo.
 
 ---
