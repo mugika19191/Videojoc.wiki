@@ -43,3 +43,10 @@ Para planificar nuestra respuesta hacía posibles riesgos, hemos tomado en cuent
 * Pagar a alguien para hacerse cargo de los riesgos: Esta opción se ha planteado siempre y cuando fuésemos una empresa profesional dedicada al sector de los videojuegos. En nuestro caso, no hemos necesitado de servicios de terceros, ya que el proyecto realizado es un trabajo universitario, y no una aplicación real.
 * Aceptar el riesgo: Desgraciadamente, cuando no queda otra opción, lo mejor es asumir el riesgo y minimizar su efecto en la medida de lo posible. Aún así, esperamos que antes de llegar a esa situación hayamos hecho todo lo posible para parar el riesgo.
 
+### 4. Seguimiento de los riesgos y documentación
+Los riesgos hay que tenerlos en cuenta durante todo el ciclo de vida del proyecto, ya que un nuevo riesgo inesperado puede aparecer en cualquier momento y poner patas arriba todo el trabajo realizado. Es por eso que documentar los riesgos es vital para evitar sorpresas no deseadas, y de alguna manera, conseguir poner a buen recaudo todo nuestro proyecto.
+
+
+***
+
+
