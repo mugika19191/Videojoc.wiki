@@ -57,6 +57,7 @@ A continuación, pondré unos ejemplos de riesgos que hemos tenido que tratar pa
 ![Captura de pantalla (7)](https://github.com/mugika19191/Videojoc/assets/91203058/ad4b7205-8f6f-4854-a06a-05874595a9dc)
 
 ## Riesgos positivos
+Aunque parezca contraproducente, hay riesgos que pueden traer efectos beneficiosos para el proyecto. A estos riesgos, les hemos llamado oportunidades, ya que un desenlace positivo de los mismos pueden significar ventajas para el grupo.
 
 
 
