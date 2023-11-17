@@ -1,6 +1,6 @@
 - [ ] REVISAR FALTAS ORTOGRÁFICAS!!!
 
-- [ ] Agradecimientos
+- [x] Agradecimientos
 - [x] Abstract
 - [ ] Índices
 - + [ ] PONER PIE DE FOTO A TODAS LAS FIGURAS
