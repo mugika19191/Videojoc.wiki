@@ -46,7 +46,18 @@ Para planificar nuestra respuesta hacía posibles riesgos, hemos tomado en cuent
 ### 4. Seguimiento de los riesgos y documentación
 Los riesgos hay que tenerlos en cuenta durante todo el ciclo de vida del proyecto, ya que un nuevo riesgo inesperado puede aparecer en cualquier momento y poner patas arriba todo el trabajo realizado. Es por eso que documentar los riesgos es vital para evitar sorpresas no deseadas, y de alguna manera, conseguir poner a buen recaudo todo nuestro proyecto.
 
+A continuación, pondré unos ejemplos de riesgos que hemos tenido que tratar para crear un entorno de trabajo seguro y sin riesgos.
 
-***
+![Captura de pantalla (2)](https://github.com/mugika19191/Videojoc/assets/91203058/e39c8432-7f0c-46ad-ba6a-a312022a3b1e)
+
+![Captura de pantalla (3)](https://github.com/mugika19191/Videojoc/assets/91203058/76cef832-0edd-4186-8f26-37349271bd6a)
+
+![Captura de pantalla (6)](https://github.com/mugika19191/Videojoc/assets/91203058/ff9b35e4-9d9b-48de-ba28-8ccc8121840d)
+
+![Captura de pantalla (7)](https://github.com/mugika19191/Videojoc/assets/91203058/ad4b7205-8f6f-4854-a06a-05874595a9dc)
+
+## Riesgos positivos
+
+
 
 
