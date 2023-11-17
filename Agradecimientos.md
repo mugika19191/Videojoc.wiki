@@ -3,7 +3,7 @@ Aunque la mayoría del trabajo ha sido creado desde 0, muchos items o assets que
 
 A continuación haremos un pequeño resumen para dar créditos y agradecer a todos esos creativos que nos han dado permiso para usar sus trabajos:
 ## Música
-* Pista de batalla: https://www.youtube.com/watch?v=xMVFMg4BKAI
+* Pista de batalla: https://www.youtube.com/watch?v=xMVFMg4BKAI   Boss Theme - Sawsquarenoise  Attribution 4.0 International (CC BY 4.0) 
 * Uso del efecto de pasos: https://pixabay.com/es/sound-effects/search/pasos/
 
 ## Assets
