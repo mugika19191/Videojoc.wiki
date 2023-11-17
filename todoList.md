@@ -6,20 +6,20 @@
 - + [ ] Motivación/Objetivos
 - + [x] Estructura del contenido
 - [x] Estado del Arte
-- [ ] Herramientas colaborativas
+- [x] Herramientas colaborativas
 - + [x] Control de versiones
 - + [x] Gestor de documentación
-- [ ] Implicaciones legales
+- [x] Implicaciones legales
 - + [x] Software, recursos, imágenes, iconos?
 - + [x] Datos personales!?
-- + [x] Creditos
+- + [x] Atribuciones
 - [x] Planificación temporal
 - [ ] Plan de riesgos
 - [ ] Diseño, implementación, pruebas...
 - + [ ] Diseño
 - + [ ] Implementacion
 - + [ ] Pruebas
-- [ ] Conclusiones del trabjo
+- [x] Conclusiones del trabjo
 - + [x] Resumen
 - + [x] Conclusiones
 - + [x] Trabajo futuro
