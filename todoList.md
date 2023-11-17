@@ -1,3 +1,5 @@
+- [ ] REVISAR FALTAS ORTOGRÁFICAS!!!
+
 - [ ] Agradecimientos
 - [x] Abstract
 - [ ] Índices
