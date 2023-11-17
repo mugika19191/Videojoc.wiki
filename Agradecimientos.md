@@ -7,4 +7,6 @@ A continuación haremos un pequeño resumen para dar créditos y agradecer a tod
 * Uso del efecto de pasos: https://pixabay.com/es/sound-effects/search/pasos/
 
 ## Assets
-Todos los assets han sido descargados de la plataforma [itch.io](https://itch.io/)
+Todos los assets han sido descargados de la plataforma [itch.io](https://itch.io/), en concreto:
+* Uso del cartel de tienda: https://b2719680.itch.io/shop-label
+* Uso de sprites de entorno: https://free-game-assets.itch.io/free-desert-mountains-3d-low-poly-pack
