@@ -4,9 +4,9 @@
 - [x] Abstract
 - [ ] Índices
 - + [ ] PONER PIE DE FOTO A TODAS LAS FIGURAS
-- [ ] Introducción  
-- + [ ] Intro
-- + [ ] Motivación/Objetivos
+- [x] Introducción  
+- + [x] Intro
+- + [x] Motivación/Objetivos
 - + [x] Estructura del contenido
 - [x] Estado del Arte
 - [x] Herramientas colaborativas
