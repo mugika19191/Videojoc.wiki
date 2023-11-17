@@ -37,3 +37,15 @@ Como podemos observar, los derechos giran en torno a la protección de los datos
 ---
 ### PEGI y distribución digital
 Los videojuegos distribuidos en STEAM de forma digital no necesitan ninguna valoración de PEGI. No tenemos capacidad para distribuir de forma física un juego pero si lo tuviéramos probablemente sería clasificado como PEGI 7, es decir, el juego contiene escenas con suave violencia que no son detallistas.
+
+---
+### Atribuciones
+Aunque la mayoría del trabajo ha sido creado desde 0, en el desarrollo del proyecto se han utilizado recursos de terceros, tomados de varios sitios diferentes. Estos objetos han sido creados por diferentes desarrolladores y creativos, los cuales mediante una licencia MIT o CreativeCommons, nos han dado total libertad para usar estos items como nos plazca.  
+A continuación haremos un pequeño resumen para dar créditos y agradecer a todos esos creativos que nos han dado permiso para usar sus trabajos:  
+#### Música
+* Pista de batalla: https://www.youtube.com/watch?v=xMVFMg4BKAI   Boss Theme - Sawsquarenoise  Attribution 4.0 International (CC BY 4.0) 
+* Uso del efecto de pasos: https://pixabay.com/es/sound-effects/search/pasos/
+#### Assets
+Todos los assets han sido descargados de la plataforma [itch.io](https://itch.io/), en concreto:
+* Uso del cartel de tienda: https://b2719680.itch.io/shop-label
+* Uso de sprites de entorno: https://free-game-assets.itch.io/free-desert-mountains-3d-low-poly-pack
