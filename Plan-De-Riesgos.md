@@ -32,3 +32,5 @@ Para poder indentificar un peligro o riesgo, primero se tiene que saber donde va
 *  Mercado
 *  Legalidad vigente
 
+### 2. Análisis de riegos
+Para poder rali
