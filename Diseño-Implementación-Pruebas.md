@@ -3,8 +3,10 @@ A la hora de proceder con el diseño, nos encontramos con una fuerte falta de te
 
 ---
 ### Implementación
+En cuanto al momento de añadir esto a nuestro proyecto, tuvimos muy en cuenta el alcance reducido del mismo, y nos centramos en un diseño funcional sobre uno altamente elaborado, así, pronto pudimos plasmar en el juego nuestras ideas de los encuentros aleatorios en un entorno laberíntico. Por supuesto, tuvimos que encontrar también una forma de finalizar el nivel, por lo que añadimos un portal especial a un nuevo entorno: la habitación del jefe de la mazmorra. Así pues, finalizamos el loop jugable implementando una tienda y a un tendero, quien nos ofrecía objetos a cambio del dinero que nos soltaban al derrotar enemigos, poniendo así los puntos sobre las íes en cuanto a la jugabilidad repetible.
 
 ---
 ### Pruebas
+Finalmente, las pruebas realizadas fueron de lo más simples. Siendo que no disponíamos de una cantidad especialmente alta de mecánicas que comprobar, nos decantamos por la prueba manual de las situaciones. A medida que íbamos implementando nuevas variables que afectasen al juego, comprobábamos su funcionamiento gracias a nuestro equipo de programadores, alterando levemente los números y empujando los límites del código. Si algo nos llamaba la atención, lo mandábamos a reparar antes de proceder con el siguiente apartado, consiguiendo un eje de gestión lineal qu enos permitía encontrar los errores con una mayor soltura.
 
 ---
