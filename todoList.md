@@ -18,10 +18,10 @@
 - + [x] Atribuciones
 - [x] Planificación temporal
 - [ ] Plan de riesgos
-- [ ] Diseño, implementación, pruebas...
-- + [ ] Diseño
-- + [ ] Implementacion
-- + [ ] Pruebas
+- [x] Diseño, implementación, pruebas...
+- + [x] Diseño
+- + [x] Implementacion
+- + [x] Pruebas
 - [x] Conclusiones del trabjo
 - + [x] Resumen
 - + [x] Conclusiones
