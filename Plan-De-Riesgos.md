@@ -37,4 +37,9 @@ Para poder realizar el plan de riesgos de una manera eficaz y segura, se deben a
 De esa manera, cada riesgo puede tener su propia prioridad, para así saber cuales son los riesgos que hay que tener en cuenta de manera inmediata o lejana.
 
 ### 3. Planificación de gestión de riesgos
+Para planificar nuestra respuesta hacía posibles riesgos, hemos tomado en cuenta cuatro mecanismos de respuesta diferentes que nos ayudarán a hacer frente a estos riesgos.
+* Esquivar el riesgo: Hemos concluido, que, obviamente, la mejor postura ante un riesgo es esquivarlo o pasarlo de largo. Si no ocurre, no tendrá ningún efecto en nuestro proyecto, pero no siempre se pueden esqivar.
+* Minimizar el efecto: Si el riesgo no se puede sortear, lo mejor que se puede hacer es reducir su efecto lo máximo posible. Esto quiere decir que debemos tomar medidas para que ese riesgo no afecte demasiado nuestro proyecto.
+* Pagar a alguien para hacerse cargo de los riesgos: Esta opción se ha planteado siempre y cuando fuésemos una empresa profesional dedicada al sector de los videojuegos. En nuestro caso, no hemos necesitado de servicios de terceros, ya que el proyecto realizado es un trabajo universitario, y no una aplicación real.
+* Aceptar el riesgo: Desgraciadamente, cuando no queda otra opción, lo mejor es asumir el riesgo y minimizar su efecto en la medida de lo posible. Aún así, esperamos que antes de llegar a esa situación hayamos hecho todo lo posible para parar el riesgo.
 
