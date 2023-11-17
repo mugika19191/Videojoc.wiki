@@ -17,7 +17,7 @@
 - + [x] Datos personales!?
 - + [x] Atribuciones
 - [x] Planificación temporal
-- [ ] Plan de riesgos
+- [x] Plan de riesgos
 - [x] Diseño, implementación, pruebas...
 - + [x] Diseño
 - + [x] Implementacion
