@@ -32,5 +32,9 @@ Para poder indentificar un peligro o riesgo, primero se tiene que saber donde va
 *  Mercado
 *  Legalidad vigente
 
-### 2. Análisis de riegos
-Para poder rali
+### 2. Análisis de riesgos
+Para poder realizar el plan de riesgos de una manera eficaz y segura, se deben analizar los posibles riesgos que pueden aparecer. Para ello, hemos tomado en cuenta tanto la probabilidad de que un suceso maligno ocurra como el efecto que puede tener ese riesgo sobre nuestro proyecto.
+De esa manera, cada riesgo puede tener su propia prioridad, para así saber cuales son los riesgos que hay que tener en cuenta de manera inmediata o lejana.
+
+### 3. Planificación de gestión de riesgos
+
