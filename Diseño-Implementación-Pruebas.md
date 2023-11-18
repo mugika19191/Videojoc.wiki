@@ -7,6 +7,6 @@ En cuanto al momento de añadir esto a nuestro proyecto, tuvimos muy en cuenta e
 
 ---
 ### Pruebas
-Finalmente, las pruebas realizadas fueron de lo más simples. Siendo que no disponíamos de una cantidad especialmente alta de mecánicas que comprobar, nos decantamos por la prueba manual de las situaciones. A medida que íbamos implementando nuevas variables que afectasen al juego, comprobábamos su funcionamiento gracias a nuestro equipo de programadores, alterando levemente los números y empujando los límites del código. Si algo nos llamaba la atención, lo mandábamos a reparar antes de proceder con el siguiente apartado, consiguiendo un eje de gestión lineal qu enos permitía encontrar los errores con una mayor soltura.
+Finalmente, las pruebas realizadas fueron de lo más simples. Siendo que no disponíamos de una cantidad especialmente alta de mecánicas que comprobar, nos decantamos por la prueba manual de las situaciones. A medida que íbamos implementando nuevas variables que afectasen al juego, comprobábamos su funcionamiento gracias a nuestro equipo de programadores, alterando levemente los números y empujando los límites del código. Si algo nos llamaba la atención, lo mandábamos a reparar antes de proceder con el siguiente apartado, consiguiendo un eje de gestión lineal que nos permitía encontrar los errores con una mayor soltura. Además, Godot dispone de una función que nos deja comprobar ciertas partes de juego sin tener que empezar desde el principio del mismo. Esto ha agilizado el proceso de prueba muchísimo.
 
 ---
