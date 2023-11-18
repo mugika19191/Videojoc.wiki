@@ -20,7 +20,10 @@ Godot engine tiene varios elementos relacionados con el diseño que pueden facil
 Godot ofrece la facilidad para alternar entre estos dos estilos sin ningún tipo de complicación. Es por eso que en nuestro juego, se pueden observar vario elementos de diferentes estilos visuales para crear una alternancia de estilos.
 <br/>
 ### Código Libre
-Al ser una tecnología de software libre, es posible que un usuario cambie y actualize los elementos del motor, creando así una relación usuario-servicio óptima y eficiente.
+Al ser una tecnología de software libre, es posible que un usuario cambie y actualice los elementos del motor, creando así una relación usuario-servicio óptima y eficiente. 
+<br/>
+### Plugins
+Godot también tiene soporte para plugins, dando la oportunidad a los creadores de modificar su experiencia creativa y facilitar el proceso de múltiples formas dependiendo de sus necesidades.
 <br/>
 ### Actualizaciones constantes
 Debido al número de usuarios activos en la plataforma, es más que frecuente una actualización cada poco tiempo que mejora varias cosas del motor
