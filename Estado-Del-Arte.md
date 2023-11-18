@@ -26,4 +26,4 @@ Al ser una tecnología de software libre, es posible que un usuario cambie y act
 Debido al número de usuarios activos en la plataforma, es más que frecuente una actualización cada poco tiempo que mejora varias cosas del motor
 <br/>
 # Conclusiones
-Después de hacer una amplia revisión del estado actual de Godot, podemos afirmar que el uso de esta tecnología esta en auge, y que debido al aumento de usuarios en los últimos meses, es más que probable que la calidad de los servicios se vea más que aumentada
+Después de hacer una amplia revisión del estado actual de Godot, podemos afirmar que el uso de esta tecnología esta en auge, y que debido al aumento de usuarios en los últimos meses, es más que probable que la calidad de los servicios se vea más que aumentada. Además, la cantidad de creadores de videojuegos que enseñan como implementar mecánicas y funciones a los proyectos de Godot también se ha visto incrementado, haciendo el proceso de aprendizaje mucho más liviano que con otros motores similares.
