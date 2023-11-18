@@ -48,4 +48,5 @@ A continuación haremos un pequeño resumen para dar créditos y agradecer a tod
 #### Assets
 Todos los assets han sido descargados de la plataforma [itch.io](https://itch.io/), en concreto:
 * Uso del cartel de tienda: https://b2719680.itch.io/shop-label
-* Uso de sprites de entorno: https://free-game-assets.itch.io/free-desert-mountains-3d-low-poly-pack
+* Uso de modelos de entorno: https://github.com/RPicster/godot4-demo-desert-light
+* Uso de sprites de enemigos: https://aekashics.itch.io/aekashics-librarium-librarium-static-batch-megapack
