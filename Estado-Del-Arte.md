@@ -9,7 +9,9 @@ Para finalizar, se hablará del estado actual del motor Godot y su posible influ
 # Investigaciones
 Vamos a dividir el estado del arte en dos partes:
 ## Uso actual de Godot
-Segun la encuesta realizada por la propia Godot en 2023, se ha podido saber que el uso de esta tecnología ha subido un 87% entre los desarrolladores independientes, sobre todo por la polémica generada por su mayor competidor relacionado con la monetización: Unity
+Segun la encuesta realizada por la propia Godot en 2023, se ha podido saber que el uso de esta tecnología ha subido un 87% entre los desarrolladores independientes, sobre todo por la polémica generada por su mayor competidor relacionado con la monetización: Unity.
+
+Hay varios ejemplos de videojuegos que han sido creados con Godot que han acabado siendo éxitos, ejemplificando que el software es capaz de hacer funcionar proyectos interesantes y de calidad. Halls of Troment,Cassette Beasts, Brotato y Dome Keeper son todos videojuegos hechos en Godot que tienen una nota superior al 90 en la página de Steam.
 <br/>
 ## Métodos de diseño en Godot Engine
 Godot engine tiene varios elementos relacionados con el diseño que pueden facilitar mucho la experiencia con el usuario que los use. Un pequeño resumen para mencionar varias curiosidades:
