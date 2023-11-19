@@ -3,7 +3,7 @@ El desarrollo de videojuegos existe como una fusión entre creatividad y tecnolo
 
 ---
 ### Motivación y Objetivos
-Este proyecto colaborativo está motivado por querer aplicar los conocimientos teóricos adquiridos a lo largo de la carrera en una aplicación práctica decidida por nosotros. El diseño de videojuegos es una oportunidad donde los conocimientos teóricos se transforman en resultados concretos, brindando oportunidades de aprendizaje. También se pretende indagar en el uso de herramientas colaborativas y su impacto en un entorno de trabajo en equipo a lo largo del periodo de desarrollo del proyecyo.
+Este proyecto colaborativo está motivado por querer aplicar los conocimientos teóricos adquiridos a lo largo de la carrera en una aplicación práctica decidida por nosotros. El diseño de videojuegos es una oportunidad donde los conocimientos teóricos se transforman en resultados concretos, brindando oportunidades de aprendizaje. También se pretende indagar en el uso de herramientas colaborativas y su impacto en un entorno de trabajo en equipo a lo largo del periodo de desarrollo del proyecto.
   
 El principal objetivo de este proyecto es el diseño y la implementación de un videojuego desde cero, intentando comprender el proceso de desarrollo de videojuegos de principio a fin. Para esto se emplearán los conocimientos adquiridos durante la carrera, además de los aprendidos a lo largo del desarrollo del trabajo en sí, pues este proyecto servirá para adquirir conocimientos exclusivos relacionados con el desarrollo de videojuegos y motores de videojuegos.
 
