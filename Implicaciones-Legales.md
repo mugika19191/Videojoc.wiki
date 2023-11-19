@@ -36,7 +36,7 @@ Como podemos observar, los derechos giran en torno a la protección de los datos
 
 ---
 ### PEGI y distribución digital
-Los videojuegos distribuidos en STEAM de forma digital no necesitan ninguna valoración de PEGI. No tenemos capacidad para distribuir de forma física un juego, pero si lo tuviéramos probablemente sería clasificado como PEGI 7, es decir, el juego contiene escenas con suave violencia que no son detallistas.
+Los videojuegos distribuidos en STEAM de forma digital no necesitan ninguna valoración de PEGI[[15]](Bibliografía#pegi). No tenemos capacidad para distribuir de forma física un juego, pero si lo tuviéramos probablemente sería clasificado como PEGI 7, es decir, el juego contiene escenas con suave violencia que no son detallistas.
 
 ---
 ### Atribuciones
