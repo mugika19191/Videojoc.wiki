@@ -14,8 +14,6 @@ Welcome to the Videojoc wiki!
 - [Conclusiones del trabjo](Conclusiones-Del-Trabajo)
 - [Bibliografía](Bibliografía)
 - [Glosario](Glosario)
-- [Anexos](Anexos)
-- [FAQ](FAQ)
 ---
 
 ### Índice de figuras
