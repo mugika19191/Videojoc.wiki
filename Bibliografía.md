@@ -24,6 +24,30 @@
 
 <a id="spritesenemigos"></a>
 **[7]** Aekashics librarium - librarium bundle ultrapack. (s. f.). Itch.Io. Recuperado 19 de septiembre de 2023, de https://aekashics.itch.io/aekashics-librarium-librarium-static-batch-megapack
+</br></br>
 
+<a id="github"></a>
+**[8]** GitHub: Let’s build from here. (s. f.). https://github.com/
+</br></br>
+
+<a id="gitlab"></a>
+**[9]** The DevSecOps platform. (s. f.). Gitlab.com. Recuperado 19 de noviembre de 2023, de https://about.gitlab.com/
+</br></br>
+
+<a id="bitbucket"></a>
+**[10]** Atlassian. (s. f.). Bitbucket. Bitbucket. Recuperado 19 de noviembre de 2023, de https://bitbucket.org/
+</br></br>
+
+<a id="overleaf"></a>
+**[11]** (S. f.-b). Overleaf.com. Recuperado 19 de noviembre de 2023, de https://es.overleaf.com/
+</br></br>
+
+<a id="drive"></a>
+**[12]** Plataforma de almacenamiento personal en la nube y uso compartido de archivos - Google. (s. f.). Google.com. Recuperado 19 de noviembre de 2023, de https://www.google.com/intl/es_es/drive/
+</br></br>
+
+<a id="wikidot"></a>
+**[13]** Wikidot - free and pro wiki hosting. (s. f.). Wikidot.com. Recuperado 19 de noviembre de 2023, de https://www.wikidot.com/
+</br></br>
 
 
