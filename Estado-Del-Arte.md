@@ -1,5 +1,5 @@
 # Introducción
-El proyecto que se ha llevado a cabo en este repositorio de GitHub ha sido realizado usando la tecnología y el motor gráfico Godot Engine. 
+El proyecto que se ha llevado a cabo en este repositorio de GitHub ha sido realizado usando la tecnología y el motor gráfico Godot Engine [[1]](Bibliografía#godot) . 
 Godot Engine es un motor gráfico de código libre bajo licencia MIT publicado por los argentinos Juan Linietsky y Ariel Manzur en 2014. Es un motor gráfico fácil de usar y muy amigable con el usuario, ya que permite alternar entre 2D y 3D de manera sutil y llevadera. En los últimos años, el uso de esta tecnología se ha visto beneficiada por varios factores externos.
 <br/>
 Con el fin de efectuar el proyecto mencionado anteriormente, se revisarán las últimas noticias relacionadas con Godot para conocer su estado actual.
