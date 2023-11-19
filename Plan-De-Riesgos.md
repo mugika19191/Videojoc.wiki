@@ -65,7 +65,7 @@ A continuación, pondré unos ejemplos de riesgos que hemos tenido que tratar pa
 
 <a id="riesgo4"></a>
 ![Captura de pantalla (7)](https://github.com/mugika19191/Videojoc/assets/91203058/ad4b7205-8f6f-4854-a06a-05874595a9dc)
-<div align="center"> Figura 5: Riesgo, perdida de información </div>
+<div align="center"> Figura 5: Riesgo, pérdida de información </div>
 <br/><br/>
 
 ## Riesgos positivos
