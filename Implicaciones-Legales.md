@@ -43,10 +43,10 @@ Los videojuegos distribuidos en STEAM de forma digital no necesitan ninguna valo
 Aunque la mayoría del trabajo ha sido creado desde 0, en el desarrollo del proyecto se han utilizado recursos de terceros, tomados de varios sitios diferentes. Estos objetos han sido producidos por diferentes desarrolladores y creativos, los cuales mediante una licencia MIT o CreativeCommons, nos han dado total libertad para usar estos items como nos plazca.  
 A continuación haremos un pequeño resumen para dar créditos y agradecer a todos esos creativos que nos han dado permiso para usar sus trabajos:  
 #### Música
-* Pista de batalla: https://www.youtube.com/watch?v=xMVFMg4BKAI   Boss Theme - Sawsquarenoise  Attribution 4.0 International (CC BY 4.0) 
-* Uso del efecto de pasos: https://pixabay.com/es/sound-effects/search/pasos/
+* [Pista de batalla](Bibliografía#boss)
+* [Uso del efecto de pasos](Bibliografía#pasos)
 #### Assets
-Todos los assets han sido descargados de la plataforma [itch.io](https://itch.io/), en concreto:
-* Uso del cartel de tienda: https://b2719680.itch.io/shop-label
-* Uso de modelos de entorno: https://github.com/RPicster/godot4-demo-desert-light
-* Uso de sprites de enemigos: https://aekashics.itch.io/aekashics-librarium-librarium-static-batch-megapack
+Todos los assets han sido descargados de la plataforma [itch.io](Bibliografía#web), en concreto:
+* [Uso del cartel de tienda](Bibliografía#tienda)
+* [Uso de modelos de entorno](Bibliografía#modelosentorno)
+* [Uso de sprites de enemigos](Bibliografía#spritesenemigos)
