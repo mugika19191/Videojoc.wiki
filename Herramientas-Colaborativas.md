@@ -1,6 +1,6 @@
 ## Control de versiones
 #### Análisis del Control de versiones: GitHub
-En nuestra búsqueda de herramientas colaborativas para respaldar el desarrollo de nuestro proyecto, la elección del sistema de control de versiones se reveló como un componente crítico. Optamos por GitHub como nuestra plataforma principal para el control de versiones, y aquí presentamos un análisis detallado basado en criterios clave y la comparación con alternativas consideradas.
+En nuestra búsqueda de herramientas colaborativas para respaldar el desarrollo de nuestro proyecto, la elección del sistema de control de versiones se reveló como un componente crítico. Optamos por GitHub [[8]](Bibliografía#github) como nuestra plataforma principal para el control de versiones, y aquí presentamos un análisis detallado basado en criterios clave y la comparación con alternativas consideradas.
 <br/><br/>
 
 
@@ -31,7 +31,7 @@ En nuestra búsqueda de herramientas colaborativas para respaldar el desarrollo 
 <br/><br/>
 
 #### Alternativas consideradas
-Después de considerar varias alternativas para el control de versiones, como GitLab y Bitbucket, finalmente optamos por GitHub. Aunque GitLab ofrece una amplia gama de características, no encontramos una ventaja significativa en términos de integración y comunidad de usuarios en comparación con GitHub. Por otro lado, aunque Bitbucket es una opción sólida, carece del reconocimiento y el amplio ecosistema que ofrece GitHub a nivel mundial en el desarrollo de software. En este caso, todas las alternativas valoradas cumplen los tres primeros criterios ( Integración con el Desarrollo del Proyecto, Gestión Efectiva de Ramas e Historial de Cambios Transparente ), sin embargo, la decisión final de utilizar Github se basó en la gran base de usuarios que garantizan que es una plataforma sólida y confiable para el control de versiones. Por otro lado, cabe mencionar que la familiaridad previa que todos los miembros del grupo tenían con la herramienta GitHub también fue un factor importante a la hora de tomar esta decisión, ya que ningún integrante había utilizado ni GitLab ni Bitbucket con anterioridad.
+Después de considerar varias alternativas para el control de versiones, como GitLab [[9]](Bibliografía#gitlab) y Bitbucket [[10]](Bibliografía#bitbucket), finalmente optamos por GitHub. Aunque GitLab ofrece una amplia gama de características, no encontramos una ventaja significativa en términos de integración y comunidad de usuarios en comparación con GitHub. Por otro lado, aunque Bitbucket es una opción sólida, carece del reconocimiento y el amplio ecosistema que ofrece GitHub a nivel mundial en el desarrollo de software. En este caso, todas las alternativas valoradas cumplen los tres primeros criterios ( Integración con el Desarrollo del Proyecto, Gestión Efectiva de Ramas e Historial de Cambios Transparente ), sin embargo, la decisión final de utilizar Github se basó en la gran base de usuarios que garantizan que es una plataforma sólida y confiable para el control de versiones. Por otro lado, cabe mencionar que la familiaridad previa que todos los miembros del grupo tenían con la herramienta GitHub también fue un factor importante a la hora de tomar esta decisión, ya que ningún integrante había utilizado ni GitLab ni Bitbucket con anterioridad.
 <br/><br/>
 
 
@@ -49,7 +49,7 @@ La elección de GitHub como nuestro sistema de control de versiones ha demostrad
 
 ## Gestor de documentación
 #### Análisis del Gestor de Documentación: Wiki de GitHub
-En el proceso de selección del gestor de documentación para nuestro proyecto colaborativo, nos embarcamos en un análisis exhaustivo, considerando múltiples criterios cruciales para la gestión eficiente de la información. Dada la naturaleza del proyecto, que se centra en el desarrollo de un software en un entorno colaborativo, la elección de la herramienta adecuada para la gestión de documentos es esencial. Entre las alternativas evaluadas, como Overleaf, Google Drive y Wikidot, decidimos implementar la funcionalidad de Wiki de GitHub, integrada directamente en el repositorio que aloja nuestro código fuente.
+En el proceso de selección del gestor de documentación para nuestro proyecto colaborativo, nos embarcamos en un análisis exhaustivo, considerando múltiples criterios cruciales para la gestión eficiente de la información. Dada la naturaleza del proyecto, que se centra en el desarrollo de un software en un entorno colaborativo, la elección de la herramienta adecuada para la gestión de documentos es esencial. Entre las alternativas evaluadas, como Overleaf [[11]](Bibliografía#overleaf), Google Drive [[12]](Bibliografía#drive) y Wikidot [[13]](Bibliografía#wikidot), decidimos implementar la funcionalidad de Wiki de GitHub, integrada directamente en el repositorio que aloja nuestro código fuente.
 <br/><br/>
 
 
