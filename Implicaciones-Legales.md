@@ -1,8 +1,8 @@
 ### Recursos Digitales
 En cuanto a la obtención de assets, hay que tener muy presente los derechos de autor a los que pueden estar sujetas las imágenes, el audio, las texturas, los modelos e incluso ciertas piezas de código predefinido, por lo que en lugar de conseguir estos recursos desde el principio, comenzamos utilizando versiones temporales o "place holder".
 
-Tras la fase inicial del desarrollo, a la hora de implementar el combate y la pantalla pertinente, utilizamos imágenes para representar a los enemigos y un fondo genérico en el que transcurrían los eventos. Por parte de los enemigos tomamos imágenes de artistas sobre las que no teníamos jurisdicción de uso, que posteriormente tuvimos que cambiar por artículos gratuitos; y en cuanto al fondo, decidimos tomar otra ruta y utilizar una Inteligencia Artificial, que a su vez nos presentó con un problema diferente, la moralidad que conlleva el uso de estas herramientas como sustituto artístico.
-Desde el comienzo habíamos barajado el empleo de los recursos gratuitos que ofrecen páginas como [itch.io](https://itch.io/game-assets/tag-8-direction), y dado que en este caso no disponemos de la financiación necesaria como para tramitar la propiedad intelectual que utilizaríamos en el proyecto, procedimos con estas muestras gratuitas.
+Tras la fase inicial del desarrollo, a la hora de implementar el combate y la pantalla pertinente, utilizamos imágenes para representar a los enemigos y un fondo genérico en el que transcurrían los eventos. Por parte de los enemigos tomamos imágenes de artistas sobre las que no teníamos jurisdicción de uso, que posteriormente tuvimos que cambiar por artículos gratuitos; y en cuanto al fondo, decidimos tomar otra ruta y utilizar una Inteligencia Artificial, que a su vez nos presentó con un problema diferente, la moralidad que conlleva el uso de estas herramientas como sustituto artístico. 
+Desde el comienzo habíamos barajado el empleo de los recursos gratuitos que ofrecen páginas como itch.io [[4]](Bibliografía#web), y dado que en este caso no disponemos de la financiación necesaria como para tramitar la propiedad intelectual que utilizaríamos en el proyecto, procedimos con estas muestras gratuitas.
 
 De la mano de esto vino el audio, excepto que en este apartado disponíamos de un encargado de sonido con el suficiente conocimiento como para crear pistas musicales desde cero, quitándonos así esta preocupación. Al final del proyecto se concretaron un total de cuatro canciones que se utilizarían en el juego, tres de ellas compuestas por nuestro especialista y una cuarta que, a falta de tiempo, fue tomada de un canal de YouTube que ofrece música gratuita sin derechos intelectuales.
 
@@ -43,10 +43,10 @@ Los videojuegos distribuidos en STEAM de forma digital no necesitan ninguna valo
 Aunque la mayoría del trabajo ha sido creado desde 0, en el desarrollo del proyecto se han utilizado recursos de terceros, tomados de varios sitios diferentes. Estos objetos han sido producidos por diferentes desarrolladores y creativos, los cuales mediante una licencia MIT o CreativeCommons, nos han dado total libertad para usar estos items como nos plazca.  
 A continuación haremos un pequeño resumen para dar créditos y agradecer a todos esos creativos que nos han dado permiso para usar sus trabajos:  
 #### Música
-* [Pista de batalla](Bibliografía#boss)
-* [Uso del efecto de pasos](Bibliografía#pasos)
+* Pista de batalla [[2]](Bibliografía#boss)
+* Uso del efecto de pasos [[3]](Bibliografía#pasos)
 #### Assets
-Todos los assets han sido descargados de la plataforma [itch.io](Bibliografía#web), en concreto:
-* [Uso del cartel de tienda](Bibliografía#tienda)
-* [Uso de modelos de entorno](Bibliografía#modelosentorno)
-* [Uso de sprites de enemigos](Bibliografía#spritesenemigos)
+Todos los assets han sido descargados de la plataforma itch.io [[4]](Bibliografía#web), en concreto:
+* Uso del cartel de tienda [[5]](Bibliografía#tienda)
+* Uso de modelos de entorno [[6]](Bibliografía#modelosentorno)
+* Uso de sprites de enemigos [[7]](Bibliografía#spritesenemigos)
