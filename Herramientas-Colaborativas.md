@@ -1,4 +1,4 @@
-## Control de versiones: comparativa de diferentes alternativas
+## Control de versiones
 #### Análisis del Control de versiones: GitHub
 En nuestra búsqueda de herramientas colaborativas para respaldar el desarrollo de nuestro proyecto, la elección del sistema de control de versiones se reveló como un componente crítico. Optamos por GitHub como nuestra plataforma principal para el control de versiones, y aquí presentamos un análisis detallado basado en criterios clave y la comparación con alternativas consideradas.
 <br/><br/>
@@ -27,7 +27,7 @@ En nuestra búsqueda de herramientas colaborativas para respaldar el desarrollo 
 
 5. Familiaridad con la herramienta:
 * Definición del Criterio: La familiaridad previa del equipo con la herramienta seleccionada puede influir en la productividad y la adaptación fluida al nuevo entorno de desarrollo.
-* Evaluación: : GitHub fue la elección natural debido a la familiaridad previa del equipo con la plataforma. Esta familiaridad agilizó la transición y permitió que todos los miembros aprovecharan rápidamente las características avanzadas, optimizando así la eficiencia del flujo de trabajo colaborativo.
+* Evaluación: GitHub fue la elección natural debido a la familiaridad previa del equipo con la plataforma. Esta familiaridad agilizó la transición y permitió que todos los miembros aprovecharan rápidamente las características avanzadas, optimizando así la eficiencia del flujo de trabajo colaborativo.
 <br/><br/>
 
 #### Alternativas consideradas
@@ -45,12 +45,11 @@ La elección de GitHub como nuestro sistema de control de versiones ha demostrad
 * Transparencia en el Historial de Cambios: El historial de cambios en GitHub es claro y accesible, lo que facilita la revisión y la comprensión de la evolución del código a lo largo del tiempo, e incluso la posibilidad de volver a versiones antiguas del código desarrollado.
 
 ---
-<br/><br/>
+<br/>
 
-
-## Gestor de documentación: comparativa de diferentes alternativas
+## Gestor de documentación
 #### Análisis del Gestor de Documentación: Wiki de GitHub
-En el proceso de selección del gestor de documentación para nuestro proyecto colaborativo, nos embarcamos en un análisis exhaustivo considerando múltiples criterios cruciales para la gestión eficiente de la información. Dada la naturaleza del proyecto, que se centra en el desarrollo de un software en un entorno colaborativo, la elección de la herramienta adecuada para la gestión de documentos es esencial. Entre las alternativas evaluadas, como Overleaf, Google Drive y Wikidot, decidimos implementar la funcionalidad de Wiki de GitHub, integrada directamente en el repositorio que aloja nuestro código fuente.
+En el proceso de selección del gestor de documentación para nuestro proyecto colaborativo, nos embarcamos en un análisis exhaustivo, considerando múltiples criterios cruciales para la gestión eficiente de la información. Dada la naturaleza del proyecto, que se centra en el desarrollo de un software en un entorno colaborativo, la elección de la herramienta adecuada para la gestión de documentos es esencial. Entre las alternativas evaluadas, como Overleaf, Google Drive y Wikidot, decidimos implementar la funcionalidad de Wiki de GitHub, integrada directamente en el repositorio que aloja nuestro código fuente.
 <br/><br/>
 
 
@@ -72,7 +71,7 @@ En el proceso de selección del gestor de documentación para nuestro proyecto c
 
 #### Alternativas consideradas
 Como se ha mencionado con anterioridad, durante el proceso de evaluación de herramientas colaborativas para nuestro proyecto, consideramos alternativas como Overleaf, Google Drive y Wikidot. Aunque cada una de estas opciones tenga sus propias fortalezas, optamos por no seleccionarlas debido a distintas razones.   
-Overleaf, a pesar de ofrecer un entorno colaborativo robusto para la creación de documentos, implicaba costos adicionales para acceder al historial de versiones, lo cual no se alineaba con nuestro objetivo de mantener el proyecto dentro de un presupuesto limitado. Además, Overleaf no cuenta de una integracióncon con el repositorio donde se encuentra el código.   
+Overleaf, a pesar de ofrecer un entorno colaborativo robusto para la creación de documentos, implicaba costos adicionales para acceder al historial de versiones, lo cual no se alineaba con nuestro objetivo de mantener el proyecto dentro de un presupuesto limitado. Además, Overleaf no cuenta de una integración con con el repositorio donde se encuentra el código.   
 Google Drive, aunque es una plataforma versátil para el almacenamiento y colaboración de documentos, y desde donde también se puede acceder a un historial de versiones, de nuevo carecía de una integración directa con el repositorio de código, lo que podría haber dificultado la gestión centralizada de la documentación. 
 Wikidot, si bien es una plataforma de wikis, no proporcionaba ni la integración con el repositorio ni el rastreo de versiones tan directos como lo hace la Wiki de GitHub, aunque sí sea una herramienta que permita el desarrollo colaborativo.  
 La elección final se basó en la capacidad de la Wiki de GitHub para integrarse perfectamente con nuestro repositorio, ofrecer un historial claro de versiones y facilitar la colaboración en tiempo real, aspectos cruciales para el éxito de nuestro proyecto colaborativo de desarrollo de software.
