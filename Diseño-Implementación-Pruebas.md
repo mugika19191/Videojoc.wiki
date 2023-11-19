@@ -1,0 +1,12 @@
+### Diseño
+A la hora de proceder con el diseño, nos encontramos con una fuerte falta de terreno común sobre el que trabajar, por lo que comenzamos con una lluvia de ideas que incluyó referencias a mecánicas con las que todos éramos familiares, y que después se desarrolló alrededor de la estructura de los "roguelike". Estos tratan principalmente de la exploración de un mapa laberíntico en el que se pueden encontrar eventos tales como encuentros de combate que dificultan el avance. Una de las principales características de este tipo de videojuegos es que, al morir el personaje, se pierde todo el progreso y se debe volver a comenzar desde cero, lo que, desde la perspectiva de diseño, incita a partidas cortas y diversas; esto se consigue, por ejemplo, mediante la aparición aleatoria de enemigos, o haciendo que los objetos ofrecidos a lo largo d el apartida sean también diferentes en cada intento, así, la experiencia del jugador será siempre diferente.
+
+---
+### Implementación
+En cuanto al momento de añadir esto a nuestro proyecto, tuvimos muy en cuenta el alcance reducido del mismo, y nos centramos en un diseño funcional sobre uno altamente elaborado, así, pronto pudimos plasmar en el juego nuestras ideas de los encuentros aleatorios en un entorno laberíntico. Por supuesto, tuvimos que encontrar también una forma de finalizar el nivel, por lo que añadimos un portal especial a un nuevo entorno: la habitación del jefe de la mazmorra. Así pues, finalizamos el loop jugable implementando una tienda y a un tendero, quien nos ofrecía objetos a cambio del dinero que nos soltaban al derrotar enemigos, poniendo así los puntos sobre las íes en cuanto a la jugabilidad repetible.
+
+---
+### Pruebas
+Finalmente, las pruebas realizadas fueron de lo más simples. Siendo que no disponíamos de una cantidad especialmente alta de mecánicas que comprobar, nos decantamos por la prueba manual de las situaciones. A medida que íbamos implementando nuevas variables que afectasen al juego, comprobábamos su funcionamiento gracias a nuestro equipo de programadores, alterando levemente los números y empujando los límites del código. Si algo nos llamaba la atención, lo mandábamos a reparar antes de proceder con el siguiente apartado, consiguiendo un eje de gestión lineal que nos permitía encontrar los errores con una mayor soltura. Además, Godot dispone de una función que nos deja comprobar ciertas partes de juego sin tener que empezar desde el principio del mismo. Esto ha agilizado el proceso de prueba muchísimo.
+
+---
