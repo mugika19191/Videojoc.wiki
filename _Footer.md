@@ -1,1 +1,1 @@
-Esta es la wiki del proyecto colaborativo. [Wiki Home](Home)
+Esta es la wiki del proyecto colaborativo. Para volver a los índices: [Wiki Home](Home)
