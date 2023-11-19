@@ -1,5 +1,4 @@
 ### Índice de contenido
-- [To-Do List (BORRAR)](todoList)
 - [Agradecimientos](Agradecimientos)
 - [Abstract](Abstract)
 - [Índices](Home)
