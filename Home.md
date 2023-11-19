@@ -10,7 +10,7 @@ Welcome to the Videojoc wiki!
 - [Implicaciones legales](Implicaciones-Legales)
 - [Planificación temporal](Planificación-Temporal)
 - [Plan de riesgos](Plan-De-Riesgos)
-- [Diseño, implementación, pruebas...](Diseño-Implementación-Pruebas)
+- [Diseño, implementación, pruebas...](Diseño-Implementación-y-Pruebas)
 - [Conclusiones del trabjo](Conclusiones-Del-Trabajo)
 - [Bibliografía](Bibliografía)
 - [Glosario](Glosario)
