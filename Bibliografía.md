@@ -50,4 +50,8 @@
 **[13]** Wikidot - free and pro wiki hosting. (s. f.). Wikidot.com. Recuperado 19 de noviembre de 2023, de https://www.wikidot.com/
 </br></br>
 
+<a id="rgpd"></a>
+**[14]** RGPD - Reglamento General de Protección de Datos. 27 de abril de 2016
+</br></br>
+
 
