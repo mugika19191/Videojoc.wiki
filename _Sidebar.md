@@ -9,7 +9,7 @@
 - [Implicaciones legales](Implicaciones-Legales)
 - [Planificación temporal](Planificación-Temporal)
 - [Plan de riesgos](Plan-De-Riesgos)
-- [Diseño, implementación, pruebas...](Diseño-Implementación-Pruebas)
+- [Diseño, implementación, pruebas...](Diseño, implementación y pruebas)
 - [Conclusiones del trabjo](Conclusiones-Del-Trabajo)
 - [Bibliografía](Bibliografía)
 - [Glosario](Glosario)
