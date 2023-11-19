@@ -20,7 +20,7 @@ Welcome to the Videojoc wiki!
 
 ### Índice de figuras
 - Figura 1: [GANTT del Proyecto](Planificación-Temporal#GANTT)
-- Figura 2: [Riesgo, mala comunicación](Plan-De-Riesgos#4.-Seguimiento-de-los-riesgos-y-documentación)
-- Figura 3: [Riesgo, falta de tiempo](Plan-De-Riesgos#4.-Seguimiento-de-los-riesgos-y-documentación)
-- Figura 4: [Riesgo, falta de conocimiento](Plan-De-Riesgos#4.-Seguimiento-de-los-riesgos-y-documentación)
-- Figura 5: [Riesgo, perdida de información](Plan-De-Riesgos#4.-Seguimiento-de-los-riesgos-y-documentación)
+- Figura 2: [Riesgo, mala comunicación](Plan-De-Riesgos#riesgo1)
+- Figura 3: [Riesgo, falta de tiempo](Plan-De-Riesgos#riesgo2)
+- Figura 4: [Riesgo, falta de conocimiento](Plan-De-Riesgos#riesgo3)
+- Figura 5: [Riesgo, perdida de información](Plan-De-Riesgos#riesgo4)
