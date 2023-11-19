@@ -64,9 +64,9 @@ En el proceso de selección del gestor de documentación para nuestro proyecto c
 * Evaluación: Aunque Overleaf ofrece un historial de versiones, la Wiki de GitHub proporciona una estructura clara y accesible para el historial de cambios. Esto facilita la revisión y comparación de versiones anteriores, contribuyendo significativamente a la transparencia y al control de versiones.
 <br/>
 
-3. Colaboración en Tiempo Real  
-* Definición del criterio: La capacidad de colaborar en tiempo real es esencial para la eficiencia del equipo, especialmente cuando se trabaja simultáneamente en la documentación.
-* Evaluación: La Wiki de GitHub cumple con este criterio al permitir la colaboración en tiempo real. Esta funcionalidad facilita la sincronización entre los miembros del equipo, asegurando que todos estén al tanto de los cambios y puedan contribuir de manera efectiva.
+3. Colaboración Simultánea
+* Definición del criterio: La capacidad de colaborar simultáneamente es esencial para la eficiencia del equipo, especialmente cuando se trabaja de manera síncrona en la documentación.
+* Evaluación: La Wiki de GitHub cumple con este criterio al permitir la colaboración paralela. Esta funcionalidad facilita la sincronización entre los miembros del equipo, asegurando que todos estén al tanto de los cambios y puedan contribuir de manera efectiva.
 <br/><br/>
 
 #### Alternativas consideradas
@@ -85,7 +85,7 @@ La implementación de la Wiki de GitHub ha demostrado ser altamente beneficiosa 
 
 * Historial de Versiones Transparente: El historial de cambios en la Wiki de GitHub es claro y accesible, proporcionando una trazabilidad efectiva de las modificaciones realizadas. Esto es esencial para la gestión precisa de versiones en un entorno de desarrollo colaborativo.
 
-* Colaboración Eficiente: La capacidad de colaborar en tiempo real ha mejorado la eficiencia del equipo al permitir que varios miembros trabajen simultáneamente en la documentación. Esto ha facilitado la comunicación y la contribución activa de cada miembro.  
+* Colaboración Eficiente: La capacidad de colaborar en simultáneamente ha mejorado la eficiencia del equipo al permitir que varios miembros trabajen de manera síncrona en la documentación. Esto ha facilitado la comunicación y la contribución activa de cada miembro.  
 <br/>
 
 Por otro lado, además de las ventajas de esta herramienta, también hemos encontrado algunos desafíos:
