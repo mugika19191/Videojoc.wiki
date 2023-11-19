@@ -13,5 +13,3 @@
 - [Conclusiones del trabjo](Conclusiones-Del-Trabajo)
 - [Bibliografía](Bibliografía)
 - [Glosario](Glosario)
-- [Anexos](Anexos)
-- [FAQ](FAQ)
