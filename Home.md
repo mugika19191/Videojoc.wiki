@@ -19,7 +19,7 @@ Welcome to the Videojoc wiki!
 ---
 
 ### Índice de figuras
-- Figura 1: [GANTT](Planificación-Temporal)
+- Figura 1: [GANTT](Planificación-Temporal#GANTT)
 
 ### Índice de tablas
 
