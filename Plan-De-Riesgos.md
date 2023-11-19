@@ -49,15 +49,23 @@ Los riesgos hay que tenerlos en cuenta durante todo el ciclo de vida del proyect
 A continuación, pondré unos ejemplos de riesgos que hemos tenido que tratar para crear un entorno de trabajo seguro y sin riesgos.
 
 ![Captura de pantalla (2)](https://github.com/mugika19191/Videojoc/assets/91203058/e39c8432-7f0c-46ad-ba6a-a312022a3b1e)
+<div align="center"> Figura 2: Riesgo, mala comunicación </div>
+<br/><br/>
 
 ![Captura de pantalla (3)](https://github.com/mugika19191/Videojoc/assets/91203058/76cef832-0edd-4186-8f26-37349271bd6a)
+<div align="center"> Figura 3: Riesgo, falta de tiempo </div>
+<br/><br/>
 
 ![Captura de pantalla (6)](https://github.com/mugika19191/Videojoc/assets/91203058/ff9b35e4-9d9b-48de-ba28-8ccc8121840d)
+<div align="center"> Figura 4: Riesgo, falta de conocimiento </div>
+<br/><br/>
 
 ![Captura de pantalla (7)](https://github.com/mugika19191/Videojoc/assets/91203058/ad4b7205-8f6f-4854-a06a-05874595a9dc)
+<div align="center"> Figura 5: Riesgo, perdida de información </div>
+<br/><br/>
 
 ## Riesgos positivos
-Aunque parezca contraproducente, hay riesgos que pueden traer efectos beneficiosos para el proyecto. A estos riesgos, les hemos llamado oportunidades, ya que un desenlace positivo de los mismos pueden significar ventajas para el grupo.
+Aunque parezca contraproducente, hay riesgos que pueden traer efectos beneficiosos para el proyecto. A estos riesgos, se les puede llamar oportunidades, ya que un desenlace positivo de los mismos pueden significar ventajas para el grupo, sin embargo, no se ha identificado ninguno.
 
 
 
