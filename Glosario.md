@@ -8,7 +8,7 @@
 
 **Plugin:** Complemento informático que permite extender las funciones de otra aplicación o programa sin tener que modificar el código​.
 
-**Branch:** Linea de desarrollo distinta de la principal.
+**Branch:** Línea de desarrollo distinta de la principal.
 
 **Sprite:** Conjunto de imágenes que representa un personaje u objeto (o una parte de ellos) de manera gráfica para poder crear cualquier efecto de movimiento.
 
