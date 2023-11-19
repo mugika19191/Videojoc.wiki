@@ -19,7 +19,7 @@ Welcome to the Videojoc wiki!
 ---
 
 ### Índice de figuras
-- Figura 1: [GANTT del Proyecto](Planificación-Temporal#GANTT)
+- Figura 1: [GANTT del Proyecto](Planificación-Temporal#fotogantt)
 - Figura 2: [Riesgo, mala comunicación](Plan-De-Riesgos#riesgo1)
 - Figura 3: [Riesgo, falta de tiempo](Plan-De-Riesgos#riesgo2)
 - Figura 4: [Riesgo, falta de conocimiento](Plan-De-Riesgos#riesgo3)
