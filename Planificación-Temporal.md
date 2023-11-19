@@ -3,6 +3,7 @@ Para poder organizar el proyecto desde una perspectiva óptima, decidimos desde 
 <br/>
 A continuación adjuntamos una imagen de nuestro diagrama GANTT, el cual básicamente resume de manera breve y ordenada la planificación de nuestro proyecto.
 
+<a id="fotogantt"></a>
 ![GANTT1](https://github.com/mugika19191/Videojoc/assets/91203058/d91d6558-d954-45cc-9fba-8cff8be381c2)
 <div align="center"> Figura 1: GANTT del proyecto  </div>
 
